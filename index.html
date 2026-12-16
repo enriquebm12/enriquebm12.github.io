@@ -1,115 +1,125 @@
-    <!DOCTYPE html>
-    <html lang="en">                                                                                            
-    <head>                                                                                                      
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
       <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>MediaStack — Personal Rclone Client</title>
-      <style>
+	eta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Hey there 👋</title>                                                                               
+      <style>                                                                                                   
         :root {
-          --bg: #0b1020;
-          --card: rgba(255, 255, 255, 0.05);
-          --border: rgba(255, 255, 255, 0.12);
-          --text: #e6ecff;
-          --muted: #9aa7c7;
-          --accent: #60a5fa;
-          --accent2: #a78bfa;
+          --bg: #0c0f1a;
+          --card: rgba(255, 255, 255, 0.045);
+          --border: rgba(255, 255, 255, 0.11);
+          --text: #f1f5f9;
+          --muted: #94a3b8;
+          --accent: #38bdf8;
+          --accent2: #f472b6;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
           min-height: 100vh;
           font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
           background:
-            radial-gradient(circle at 15% 20%, rgba(96, 165, 250, 0.18), transparent 40%),
-            radial-gradient(circle at 85% 80%, rgba(167, 139, 250, 0.18), transparent 40%),
+            radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.18), transparent 40%),
+            radial-gradient(circle at 80% 80%, rgba(244, 114, 182, 0.16), transparent 40%),
             var(--bg);
           color: var(--text);
           display: grid;
           place-items: center;
           padding: 2rem 1rem;
-          line-height: 1.65;                                                                                    
+          line-height: 1.65;
         }
         main {
-          max-width: 680px;
+          max-width: 620px;
           width: 100%;
           background: var(--card);
-          border: 1px solid var(--border);                                                                      
-          border-radius: 18px;
-          padding: 2.25rem;
-          backdrop-filter: blur(12px);
-          box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+          border: 1px solid var(--border);
+          border-radius: 20px;
+          padding: 2.5rem;
+          backdrop-filter: blur(14px);
+          box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);                                                          
         }
-        .badge {
-          display: inline-block;                                                                                
-          font-size: 0.78rem;
-          letter-spacing: 0.06em;
-          text-transform: uppercase;
-          color: var(--accent);
-          background: rgba(96, 165, 250, 0.12);
-          border: 1px solid rgba(96, 165, 250, 0.3);
-          padding: 0.25rem 0.7rem;
-          border-radius: 999px;
-          margin-bottom: 1rem;
+        .wave {
+          display: inline-block;
+          font-size: 2.2rem;
+          margin-bottom: 0.75rem;
+          animation: wave 2.2s infinite;
+          transform-origin: 70% 70%;
         }
-	h1 {
-          font-size: 1.9rem;
-          font-weight: 700;                                                                                     
-          background: linear-gradient(90deg, var(--accent), var(--accent2));                                    
+        @keyframes wave {
+          0%, 60%, 100% { transform: rotate(0deg); }
+          10%, 30% { transform: rotate(14deg); }
+          20% { transform: rotate(-8deg); }                                                                     
+          40% { transform: rotate(-4deg); }
+          50% { transform: rotate(10deg); }                                                                     
+        }
+        h1 {
+          font-size: 2rem;
+          font-weight: 700;
+          background: linear-gradient(90deg, var(--accent), var(--accent2));
           -webkit-background-clip: text;
           -webkit-text-fill-color: transparent;
-          margin-bottom: 0.6rem;
-        }                                                                                                       
+          margin-bottom: 0.75rem;
+        }
         p { color: var(--muted); margin-bottom: 1rem; }                                                         
+        .pills {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 0.5rem;                                                                                          
+          margin: 1.25rem 0 0.5rem;
+        }
+        .pill {
+          font-size: 0.82rem;
+          color: var(--text);
+          background: rgba(255, 255, 255, 0.06);
+          border: 1px solid var(--border);
+          padding: 0.3rem 0.75rem;
+          border-radius: 999px;
+        }
         hr {
           border: none;
           border-top: 1px solid var(--border);
-          margin: 1.75rem 0;
+          margin: 1.85rem 0;
         }
-	h2 {
-          font-size: 1.15rem;   
-	  color: var(--text); 
-	  margin-bottom: 0.6rem;
-	}
-	ul {
-	  padding-left: 1.25rem;
-	  color: var(--muted);
-	  margin-bottom: 1rem;       
-	}
-	li { margin-bottom: 0.4rem; }
-	footer {
+        h2 {
+          font-size: 1.05rem;
+          color: var(--text);
+          margin-bottom: 0.5rem;
+        }
+        footer {
           margin-top: 1.5rem;
-          font-size: 0.85rem; 
-	  color: var(--muted);
-          opacity: 0.8;                                                                                         
+          font-size: 0.82rem;
+          color: var(--muted);
+          opacity: 0.75;
         }
       </style>
     </head>
     <body>
       <main>
-        <span class="badge">Private Self-Hosted App</span>
-        <h1>MediaStack Cloud Sync</h1>
+        <div class="wave" aria-hidden="true">👋</div>                                                           
+        <h1>Welcome to my tiny corner of the web.</h1>
         <p>
-          Personal OAuth client used exclusively to connect a private home server
-          to Google Drive via <strong>rclone</strong> with client-side encryption.
+          Nothing flashy to sell here — just a small personal sandbox for side projects,
+          weekend tinkering, and keeping curious minds busy.
         </p>
+  
+        <div class="pills">
+          <span class="pill">☕ Powered by coffee</span>                                                        
+          <span class="pill">🛠️ Always tinkering</span>                                                         
+          <span class="pill">🚀 Shipping little experiments</span>                                              
+        </div>
   
         <hr />
   
         <section id="privacy">
           <h2>Privacy Policy</h2>
           <p>
-            This application is strictly for personal, single-user use and is not
-            offered to the public.
+            Short and sweet: this site and any personal tools linked to it are strictly
+            for private, personal use. No cookies, no trackers, no ads, and no personal
+            data is collected, stored, or shared with anyone.
           </p>
-          <ul>
-            <li>No user data is collected, shared, sold, or transmitted to any third party.</li>
-            <li>OAuth credentials are stored locally on the owner's private server solely to authenticate with  
-            Google Drive APIs.</li>
-            <li>All files uploaded by this client are encrypted locally before leaving the owner's              
-            hardware.</li>
-          </ul>
         </section>
   
-        <footer>Personal use only &middot; Powered by rclone</footer>
+        <footer>Built for fun &middot; Zero trackers</footer>
       </main>
     </body>
     </html>
